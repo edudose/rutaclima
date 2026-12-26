@@ -1,0 +1,29 @@
+Tapereko («estado del camino», en guaraní). El tiempo y el camino, antes de salir. Versión de prueba.
+
+Es un pronóstico experimental y sin garantía. No reemplaza a los avisos oficiales ni al criterio de quien maneja.
+Esta aplicación no es oficial. Ninguna de las instituciones que se nombran abajo la patrocina ni la avala.
+
+El programa de la página (el código de index.html) es de Tapereko, (c) 2026, con todos los derechos reservados: se
+puede usar la página, pero no copiar ni reutilizar su código sin permiso. Los datos de terceros conservan sus licencias.
+
+Fuentes y licencias. Los datos fueron recortados, promediados y procesados por Tapereko.
+- ECMWF Open Data (https://www.ecmwf.int/en/forecasts/datasets/open-data).
+  Licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- Servicio Meteorológico Nacional de Argentina, WRF (https://registry.opendata.aws/smn-ar-wrf-dataset).
+  Licencia CC BY 2.5 AR (https://creativecommons.org/licenses/by/2.5/ar/).
+- (c) colaboradores de OpenStreetMap (https://www.openstreetmap.org/copyright). La red vial y la lista de lugares que
+  van dentro de index.html, en formato legible por máquina, son un extracto simplificado (datos del 11 de noviembre de
+  2026) y quedan bajo la Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Las calles, las
+  esquinas y los sitios del buscador y el mapa de fondo (teselas de Protomaps, https://protomaps.com) salen de los
+  mismos datos y quedan bajo la misma licencia.
+- Instituto Nacional de Estadística del Paraguay, Cartografía Censal 2022 (archivos de octubre de 2024;
+  https://www.ine.gov.py/microdatos/cartografia-digital-2022.php), bajo la Licencia de Uso de la Información y los Datos
+  Abiertos Públicos (Decreto 4064, Ley 5282/2014; https://www.ine.gov.py/microdatos/license.php).
+- Ministerio de Obras Públicas y Comunicaciones del Paraguay (https://mopc.gov.py/servicios/estado-de-las-rutas/).
+- Dirección de Meteorología e Hidrología del Paraguay (DMH-DINAC), avisos meteorológicos
+  (https://cap-sources.s3.amazonaws.com/py-dmh-es/rss.xml), publicados como dominio público.
+- NASA, GPM IMERG Early Precipitation L3 Half Hourly 0.1 degree x 0.1 degree V07, GES DISC,
+  doi:10.5067/GPM/IMERG/3B-HH-E/07.
+- Partes de aeropuerto: archivo de Iowa Environmental Mesonet (https://mesonet.agron.iastate.edu).
+- maplibre-gl.js y maplibre-gl.css: MapLibre GL JS 5.24.0, (c) MapLibre contributors, licencia BSD de 3 cláusulas
+  (https://github.com/maplibre/maplibre-gl-js/blob/v5.24.0/LICENSE.txt).
